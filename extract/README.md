@@ -1,0 +1,1 @@
+This repository does not include any of the game's assets, and you will need an original decrypted base ROM.
