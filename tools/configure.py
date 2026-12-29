@@ -33,7 +33,7 @@ OBJDIFF_VERSION = 'v3.8.3'
 MWCC_VERSION = "dsi/1.1"
 DECOMP_ME_COMPILER = "mwcc_40_1018"
 CC_FLAGS = " ".join([
-    "-O2,p",                # Optimize maximally for performance
+    "-O4,p",                # Optimize maximally for performance
     "-enum int",            # Use int-sized enums
     "-char signed",         # Char type is signed
     "-str noreuse",         # Equivalent strings are different objects
