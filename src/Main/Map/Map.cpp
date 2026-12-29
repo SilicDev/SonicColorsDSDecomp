@@ -117,7 +117,7 @@ THUMB void func_02031708(MapInfo *param_1, u32 param_2) {
 THUMB u32 func_02031754(MapInfo *param_1, u16 id) {
     u32 var1 = 0;
     u32 var2 = (u16) param_1->data_0x80;
-    if (var2 > 0) {
+    if (var2 > var1) {
         do {
             s32 test = *(s32 *) ((s32) param_1 + var1 * 4);
             if (test == id) {
@@ -173,7 +173,7 @@ THUMB void func_02031828(MapInfo *param_1) {
 }
 
 THUMB void func_02031864(MapInfo *param_1) {
-    u16 var1 = *(u16 *) ((u32) &data_02121068 + 4);
+    u16 var1 = *(u16 *) (2 + &data_02121068);
     if ((var1 & 1) != 0) {
         func_02031808(param_1);
         return;
