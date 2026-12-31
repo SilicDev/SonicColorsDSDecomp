@@ -117,30 +117,27 @@ ARM s32 func_ov000_0213bda8(UnkStruct_ov000_0213bba0 *param_1) {
     s32 var1;
     s32 var2;
     s32 var3;
-    if ((param_1->data_0x10.data_0x10 & 0x40) != 0) {
-        var1 = func_ov000_0213be54(param_1);
-        if (var1 < 0) {
-            return var1;
+    if (((param_1->data_0x10.data_0x10 & 0x40) == 0) || (var1 = func_ov000_0213be54(param_1), 0 <= var1)) {
+        var2 = param_1->data_0x00;
+        var1 = data_ov000_02161aa0->data_0x10.u32;
+        if (var2 >= var1) {
+            var1 = data_ov000_02161aa0->data_0x18 + -1;
+            if (var2 <= var1) {
+                var1 = var2;
+            }
         }
-    }
-    var2 = param_1->data_0x00;
-    var1 = data_ov000_02161aa0->data_0x10.u32;
-    if ((s32) var1 <= var2) {
-        var1 = data_ov000_02161aa0->data_0x18 + -1;
-        if (var2 <= var1) {
-            var1 = var2;
+        var2 = data_ov000_02161aa0->data_0x14;
+        var3 = param_1->data_0x04;
+        if (var3 >= var2) {
+            var2 = data_ov000_02161aa0->data_0x1C + -1;
+            if (var3 <= var2) {
+                var2 = var3;
+            }
         }
+        var2 = ((var2 >> 4) * (s32) data_ov000_02161aa0->data_0x08 + (var1 >> 4) +
+                (*(u32 **) &data_ov000_02161aa0)[(u16) param_1->data_0x10.data_0x10 & 1]);
+        var1 = (&data_ov000_02160e2c)[*(u8 *) var2](param_1);
     }
-    var3 = param_1->data_0x04;
-    var2 = data_ov000_02161aa0->data_0x14;
-    if ((s32) data_ov000_02161aa0->data_0x14 <= var3) {
-        var2 = data_ov000_02161aa0->data_0x1C + -1;
-        if (var3 <= var2) {
-            var2 = var3;
-        }
-    }
-    var1 = (&data_ov000_02160e2c)[*(u8 *) ((&data_ov000_02161aa0[(param_1->data_0x10.data_0x10) & 1] +
-                                            (var2 >> 4) * (s32) data_ov000_02161aa0->data_0x08 + (var1 >> 4)))](param_1);
     return var1;
 }
 
@@ -332,6 +329,8 @@ ARM u32 func_ov000_0213c1d8(UNK_PTR param_1) {
     return var1;
 }
 
+ARM void func_ov000_0213c20c(UNK_PTR param_1, s32 param_2, unk32 param_3) {}
+
 ARM void func_ov000_0213c89c(UNK_PTR param_1) {
     s16 var1;
     s16 var2;
@@ -349,3 +348,5 @@ ARM void func_ov000_0213c89c(UNK_PTR param_1) {
     unk32 local_1c;
     unk32 local_18;
 }
+
+ARM void func_ov000_0213ca44(UNK_PTR param_1) {}
